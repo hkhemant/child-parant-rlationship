@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>child child rlationship </title>
+    <style>
+        #a1{
+            width: 500px;
+            height: 500px;
+            background: red;
+            
+        }
+        #a2{
+            width: 250px;
+            height: 250px;
+            background: green;
+        }
+        #a3{
+            width: 250px;
+            height: 250px;
+            background: blue;
+        }
+        #a1:hover #a2{
+            background: purple;
+            border-radius: 250px;
+        }
+        #a1:hover #a3{
+            background: yellow;
+            border-radius: 2500px;
+        }
+        #aa2{
+            width: 100px;
+            height: 100px;
+            background: black;
+        }
+        #a1:hover #aa2{
+            background: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <div id="a1">
+        <div id="a2">
+            <div id="aa2"></div>
+        </div>
+        <div id="a3">
+            <div id="aa3"></div>
+        </div>
+    </div>
+</body>
+</html>
